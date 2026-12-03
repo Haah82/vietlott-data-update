@@ -1,6 +1,6 @@
 # 🔮 Vietlott Prediction Summary
 
-> **Generated**: 2026-12-02 11:16:55
+> **Generated**: 2026-12-03 15:26:17
 >
 > This document contains machine learning predictions for Vietnamese lottery data.
 > This is an experimental module for educational purposes only.
@@ -14,9 +14,9 @@
 #### Monte Carlo Analysis (100 sims x 50 draws)
 | Metric | Value |
 |--------|-------|
-| Mean Profit | 40,997,000.0 VND |
-| Prob. of Profit | 1.00% |
-| Std Deviation | 497,519,329.565194 VND |
+| Mean Profit | 190,949,000.0 VND |
+| Prob. of Profit | 4.00% |
+| Std Deviation | 979,842,138.9177952 VND |
 
 
 #### Configuration
@@ -40,28 +40,31 @@
 | Metric | Value |
 |--------|-------|
 | Total cost | 263,400,000 VND |
-| Total gain | 44,100,000 VND |
-| Net profit/loss | -219,300,000 VND |
-| ROI | -83.26% |
+| Total gain | 5,047,300,000 VND |
+| Net profit/loss | 4,783,900,000 VND |
+| ROI | 1816.21% |
 
 #### Match Distribution
-  - **4 matches**: 33 times
-  - **3 matches**: 552 times
-  - **2 matches**: 3,673 times
-  - **1 matches**: 10,888 times
-  - **0 matches**: 11,194 times
+  - **5 matches**: 1 times
+  - **4 matches**: 42 times
+  - **3 matches**: 526 times
+  - **2 matches**: 3,654 times
+  - **1 matches**: 10,799 times
+  - **0 matches**: 11,318 times
 
 #### Best Results (5+ matches)
-No results with 5+ matches found.
+| date                | result                      | predicted               |   correct_num |
+|:--------------------|:----------------------------|:------------------------|--------------:|
+| 2021-03-23 00:00:00 | [9, 13, 17, 33, 34, 53, 31] | [33, 54, 17, 31, 9, 34] |             5 |
 
 ### 🔥 Frequency (Hot)
 
 #### Monte Carlo Analysis (100 sims x 50 draws)
 | Metric | Value |
 |--------|-------|
-| Mean Profit | -9,049,000.0 VND |
+| Mean Profit | -9,105,000.0 VND |
 | Prob. of Profit | 0.00% |
-| Std Deviation | 464,972.0421702793 VND |
+| Std Deviation | 418,240.36151476344 VND |
 
 
 #### Configuration
@@ -85,16 +88,16 @@ No results with 5+ matches found.
 | Metric | Value |
 |--------|-------|
 | Total cost | 263,400,000 VND |
-| Total gain | 47,200,000 VND |
-| Net profit/loss | -216,200,000 VND |
-| ROI | -82.08% |
+| Total gain | 49,450,000 VND |
+| Net profit/loss | -213,950,000 VND |
+| ROI | -81.23% |
 
 #### Match Distribution
-  - **4 matches**: 40 times
-  - **3 matches**: 544 times
-  - **2 matches**: 3,741 times
-  - **1 matches**: 10,863 times
-  - **0 matches**: 11,152 times
+  - **4 matches**: 42 times
+  - **3 matches**: 569 times
+  - **2 matches**: 3,659 times
+  - **1 matches**: 10,984 times
+  - **0 matches**: 11,086 times
 
 #### Best Results (5+ matches)
 No results with 5+ matches found.
@@ -104,9 +107,9 @@ No results with 5+ matches found.
 #### Monte Carlo Analysis (100 sims x 50 draws)
 | Metric | Value |
 |--------|-------|
-| Mean Profit | -9,103,500.0 VND |
-| Prob. of Profit | 0.00% |
-| Std Deviation | 419,538.73480287846 VND |
+| Mean Profit | 40,972,500.0 VND |
+| Prob. of Profit | 1.00% |
+| Std Deviation | 497,466,545.5271843 VND |
 
 
 #### Configuration
@@ -130,32 +133,32 @@ No results with 5+ matches found.
 | Metric | Value |
 |--------|-------|
 | Total cost | 263,400,000 VND |
-| Total gain | 10,043,100,000 VND |
-| Net profit/loss | 9,779,700,000 VND |
-| ROI | 3712.87% |
+| Total gain | 10,043,900,000 VND |
+| Net profit/loss | 9,780,500,000 VND |
+| ROI | 3713.17% |
 
 #### Match Distribution
   - **5 matches**: 2 times
-  - **4 matches**: 27 times
-  - **3 matches**: 592 times
-  - **2 matches**: 3,766 times
-  - **1 matches**: 10,854 times
-  - **0 matches**: 11,099 times
+  - **4 matches**: 31 times
+  - **3 matches**: 568 times
+  - **2 matches**: 3,828 times
+  - **1 matches**: 10,822 times
+  - **0 matches**: 11,089 times
 
 #### Best Results (5+ matches)
-| date                | result                      | predicted               |   correct_num |
-|:--------------------|:----------------------------|:------------------------|--------------:|
-| 2023-08-29 00:00:00 | [1, 8, 20, 25, 35, 53, 54]  | [8, 20, 25, 30, 35, 54] |             5 |
-| 2020-06-30 00:00:00 | [5, 11, 18, 19, 20, 21, 52] | [2, 5, 18, 20, 21, 52]  |             5 |
+| date                | result                       | predicted                |   correct_num |
+|:--------------------|:-----------------------------|:-------------------------|--------------:|
+| 2021-10-12 00:00:00 | [14, 17, 31, 33, 42, 50, 40] | [14, 28, 31, 33, 40, 50] |             5 |
+| 2017-08-05 00:00:00 | [1, 5, 11, 32, 40, 45, 43]   | [1, 11, 32, 37, 40, 45]  |             5 |
 
 ### 🧩 Pattern Analysis
 
 #### Monte Carlo Analysis (100 sims x 50 draws)
 | Metric | Value |
 |--------|-------|
-| Mean Profit | 91,012,000.0 VND |
-| Prob. of Profit | 2.00% |
-| Std Deviation | 699,916,312.5731533 VND |
+| Mean Profit | 40,957,000.0 VND |
+| Prob. of Profit | 1.00% |
+| Std Deviation | 497,452,966.11941123 VND |
 
 
 #### Configuration
@@ -179,28 +182,31 @@ No results with 5+ matches found.
 | Metric | Value |
 |--------|-------|
 | Total cost | 263,400,000 VND |
-| Total gain | 39,800,000 VND |
-| Net profit/loss | -223,600,000 VND |
-| ROI | -84.89% |
+| Total gain | 5,045,250,000 VND |
+| Net profit/loss | 4,781,850,000 VND |
+| ROI | 1815.43% |
 
 #### Match Distribution
-  - **4 matches**: 29 times
-  - **3 matches**: 506 times
-  - **2 matches**: 3,721 times
-  - **1 matches**: 10,945 times
-  - **0 matches**: 11,139 times
+  - **5 matches**: 1 times
+  - **4 matches**: 35 times
+  - **3 matches**: 555 times
+  - **2 matches**: 3,751 times
+  - **1 matches**: 10,721 times
+  - **0 matches**: 11,277 times
 
 #### Best Results (5+ matches)
-No results with 5+ matches found.
+| date                | result                       | predicted               |   correct_num |
+|:--------------------|:-----------------------------|:------------------------|--------------:|
+| 2018-12-15 00:00:00 | [14, 17, 49, 52, 53, 55, 12] | [9, 12, 14, 17, 49, 55] |             5 |
 
 ### 📊 Bayesian Inference
 
 #### Monte Carlo Analysis (100 sims x 50 draws)
 | Metric | Value |
 |--------|-------|
-| Mean Profit | 40,899,500.0 VND |
-| Prob. of Profit | 1.00% |
-| Std Deviation | 497,509,012.1040522 VND |
+| Mean Profit | -9,088,500.0 VND |
+| Prob. of Profit | 0.00% |
+| Std Deviation | 399,615.7529427487 VND |
 
 
 #### Configuration
@@ -224,28 +230,32 @@ No results with 5+ matches found.
 | Metric | Value |
 |--------|-------|
 | Total cost | 263,400,000 VND |
-| Total gain | 46,250,000 VND |
-| Net profit/loss | -217,150,000 VND |
-| ROI | -82.44% |
+| Total gain | 10,047,400,000 VND |
+| Net profit/loss | 9,784,000,000 VND |
+| ROI | 3714.50% |
 
 #### Match Distribution
-  - **4 matches**: 38 times
-  - **3 matches**: 545 times
-  - **2 matches**: 3,740 times
-  - **1 matches**: 10,854 times
-  - **0 matches**: 11,163 times
+  - **5 matches**: 2 times
+  - **4 matches**: 41 times
+  - **3 matches**: 538 times
+  - **2 matches**: 3,646 times
+  - **1 matches**: 10,844 times
+  - **0 matches**: 11,269 times
 
 #### Best Results (5+ matches)
-No results with 5+ matches found.
+| date                | result                       | predicted                |   correct_num |
+|:--------------------|:-----------------------------|:-------------------------|--------------:|
+| 2021-12-11 00:00:00 | [8, 13, 17, 22, 42, 51, 45]  | [8, 12, 13, 22, 42, 45]  |             5 |
+| 2019-09-14 00:00:00 | [10, 36, 42, 44, 45, 54, 14] | [10, 14, 42, 45, 54, 55] |             5 |
 
 ### ⏳ Poisson Gap (Overdue)
 
 #### Monte Carlo Analysis (100 sims x 50 draws)
 | Metric | Value |
 |--------|-------|
-| Mean Profit | 40,914,500.0 VND |
-| Prob. of Profit | 1.00% |
-| Std Deviation | 497,477,343.3682684 VND |
+| Mean Profit | 90,955,500.0 VND |
+| Prob. of Profit | 2.00% |
+| Std Deviation | 700,038,623.6092621 VND |
 
 
 #### Configuration
@@ -269,19 +279,23 @@ No results with 5+ matches found.
 | Metric | Value |
 |--------|-------|
 | Total cost | 263,400,000 VND |
-| Total gain | 37,200,000 VND |
-| Net profit/loss | -226,200,000 VND |
-| ROI | -85.88% |
+| Total gain | 10,041,250,000 VND |
+| Net profit/loss | 9,777,850,000 VND |
+| ROI | 3712.17% |
 
 #### Match Distribution
-  - **4 matches**: 22 times
-  - **3 matches**: 524 times
-  - **2 matches**: 3,609 times
-  - **1 matches**: 10,814 times
-  - **0 matches**: 11,371 times
+  - **5 matches**: 2 times
+  - **4 matches**: 29 times
+  - **3 matches**: 535 times
+  - **2 matches**: 3,580 times
+  - **1 matches**: 10,661 times
+  - **0 matches**: 11,533 times
 
 #### Best Results (5+ matches)
-No results with 5+ matches found.
+| date                | result                       | predicted               |   correct_num |
+|:--------------------|:-----------------------------|:------------------------|--------------:|
+| 2022-08-18 00:00:00 | [23, 27, 31, 37, 38, 42, 26] | [4, 26, 27, 37, 38, 42] |             5 |
+| 2022-02-22 00:00:00 | [9, 16, 19, 23, 25, 39, 4]   | [9, 16, 19, 25, 39, 53] |             5 |
 
 
 
